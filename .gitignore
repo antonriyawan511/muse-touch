@@ -1,0 +1,21 @@
+# Rahasia pribadi — jangan pernah di-commit
+.host
+.token
+keystore.jks
+keystore.pass
+relay/.device_token
+relay/.client_token
+relay/.url
+relay/.pairing_secret
+*.jks
+*.keystore
+
+# Hasil build
+*.apk
+*.apk.idsig
+build/
+__pycache__/
+toolchain/
+
+# Screenshot / artefak lokal
+*.webp

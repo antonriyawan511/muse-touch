@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Muse Touch</string>
+    <string name="service_description">Memungkinkan Muse membaca struktur layar dan melakukan tap/swipe atas permintaan pemilik HP, lewat jaringan privat Tailscale dengan token akses.</string>
+</resources>

@@ -1,0 +1,23 @@
+# Muse Touch Relay — contoh konfigurasi Wrangler (prototipe, belum deploy)
+# Salin sesuaikan nama bila perlu, lalu ikuti README.md.
+
+name = "muse-touch-relay"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+workers_dev = true
+
+# Satu Durable Object per perangkat (ruangan relay).
+[[durable_objects.bindings]]
+name = "RELAY_ROOM"
+class_name = "RelayRoom"
+
+# Migrasi awal. new_sqlite_classes = penyimpanan SQLite-backed,
+# yang dibutuhkan agar Durable Objects bisa jalan di Workers Free plan.
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["RelayRoom"]
+
+# Secret TIDAK ditulis di sini. Set lewat:
+#   wrangler secret put RELAY_DEVICE_TOKEN
+#   wrangler secret put RELAY_CLIENT_TOKEN
+# (dua token berbeda, acak, minimal 32 karakter)
